@@ -1,0 +1,10 @@
+{
+  "id": "example-inspection-001",
+  "at": "2026-01-03T09:30:00Z",
+  "task_id": "example-sample",
+  "change": "Reviewer checked the practice item.",
+  "status": "Inspected",
+  "summary": "Inspection passed and the upstream acknowledgement is pending.",
+  "next_step": "Reconcile this result on the original task.",
+  "evidence": ["sample-fixture/receipt-2"]
+}
